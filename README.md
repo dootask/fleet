@@ -1,15 +1,38 @@
-# Fleet & Vehicle Management (`fleet`)
+# Fleet & Vehicle Management
 
-Enterprise vehicle dispatch, fleet registry, fuel/EV/maintenance cost ledger, and automated compliance alert plugin for DooTask v2.
+Manage company vehicles cleanly from booking and conflict-free dispatch to odometer photo logs, expenses, and renewal alerts.
 
-## Key Capabilities
-- **Visual Dispatch Timeline & Anti-Conflict Lock**: Day and week dispatch views per vehicle. Clicking any open time slot opens a pre-filled trip request form. SQLite `BEGIN IMMEDIATE` transactions guarantee conflict-free scheduling (`HTTP 409 VEHICLE_CONFLICT` with conflicting trip number and requester) and block maintenance/retired vehicles.
-- **End-to-End Trip Lifecycle**: Request → Fleet Admin Approval / Reassignment → Key Pickup Checkout (auto-fills current odometer) → Return Registration (validates `endOdometer >= startOdometer`, updates vehicle total mileage, tracks parking/toll/fuel fees, checks vehicle condition, and attaches dashboard/exterior photos via whitelisted 60-second signed links).
-- **Vehicle Registry & Cost Analytics**: Manage MPV, EV sedan, SUV, and cargo van profiles; record fuel, EV charging, maintenance, and violation costs; automatically calculate monthly total operating cost and cost per 100 km per vehicle.
-- **Automated Expiry & Mileage Alerts**: Periodic background scan flags insurance, annual inspection, and maintenance dates within 30 days or odometer readings nearing maintenance thresholds—syncing app badges, pushing DooTask group digests, and offering one-click DooTask task creation.
-- **Dual-Sheet Excel Export**: Generates a true `.xlsx` workbook with Sheet 1 (Trip Dispatch & Mileage Details) and Sheet 2 (Monthly Vehicle Cost & Fuel/Maintenance Summary).
+<!-- github-only-start -->
+![Fleet & Vehicle Management Preview](docs/preview.png)
+<!-- github-only-end -->
 
-## Architecture
-- **Backend**: 100% MoonBit 1.0 Native single binary (`moonbitlang/async` + SQLite WAL + `dootask/plugin_kit`) with precompressed `.br`/`.gz` static SPA serving.
-- **Frontend**: React 19 + Vite 7 + TypeScript + Tailwind v4 + Radix UI + Lucide icons.
-- **Runtime Image**: Distroless multi-arch (`linux/amd64`, `linux/arm64`), target size ≤ 35 MB.
+## Key Features
+
+- **Visual Dispatch Timeline**: View all vehicles on a day/week schedule with automatic double-booking prevention.
+- **End-to-End Trip Lifecycle**: Track request, approval, checkout, and return with start/end odometer readings and photo proof.
+- **Fuel, Maintenance & Cost Analytics**: Log fuel, EV charging, repairs, and fines with automatic monthly and per-100km cost metrics.
+- **Insurance & Service Alerts**: Receive automated reminders 30 days ahead of insurance, inspection, or service due dates.
+- **Fleet Reports & Excel Export**: Export trip histories and vehicle expense sheets for monthly reconciliation.
+
+## Ideal For
+
+- Admin & Fleet Managers: daily vehicle dispatch, airport pickups, and condition logs
+- Field & Sales Teams: easy trip requests with clear mileage and fuel accountability
+- Finance & Operations: per-vehicle cost tracking and compliance renewal monitoring
+
+## Quick Start
+
+1. Register company vehicles with current mileage and renewal dates in Vehicles.
+2. Employees submit trip requests; dispatchers assign conflict-free vehicles from the timeline.
+3. Log checkout/return mileage with photos and record fuel or maintenance in Expenses.
+
+<!-- github-only-start -->
+---
+
+## About DooTask
+
+This plugin is built for **[DooTask](https://github.com/kuaifan/dootask)**, an open-source project collaboration and team messaging platform. Install it with one click from the DooTask App Store.
+
+- Main Repository: [https://github.com/kuaifan/dootask](https://github.com/kuaifan/dootask)
+- Website: [https://www.dootask.com](https://www.dootask.com)
+<!-- github-only-end -->

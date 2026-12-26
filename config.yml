@@ -2,8 +2,8 @@ name:
   en: Fleet & Vehicle Management
   zh: 企业用车与车队管理
 description:
-  en: Enterprise vehicle dispatch & fleet management hub with visual day/week timeline, SQLite BEGIN IMMEDIATE conflict lock, full trip lifecycle (request, approve, checkout, return with odometer & photo evidence), fuel/EV/maintenance/violation cost ledger with per-100km analytics, automated 30-day insurance/inspection/maintenance alerts, and dual-sheet Excel export.
-  zh: 企业行政用车与公车车队管理中心，支持日/周可视化派车时间轴、SQLite 事务防撞车冲突锁、申请→审批派车→出车领钥匙→归还登记与里程/照片留证闭环、油电维保与违章台账（自动核算单车月成本与百公里成本）、30 天证照与保养到期定时预警及双表 Excel 导出。
+  en: Company vehicle dispatch and fleet hub with timelines, conflict locks, trip logs, and vehicle cost analytics.
+  zh: 企业公车调度与车队管理，支持派车时间轴、防撞车、出还车留证及成本核算。
 author: kuaifan
 website: https://www.dootask.com/
 github: https://github.com/dootask/fleet
