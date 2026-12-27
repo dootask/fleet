@@ -2,8 +2,8 @@ name:
   en: Fleet & Vehicle Management
   zh: 企业用车与车队管理
 description:
-  en: Company vehicle dispatch and fleet hub with timelines, conflict locks, trip logs, and vehicle cost analytics.
-  zh: 企业公车调度与车队管理，支持派车时间轴、防撞车、出还车留证及成本核算。
+  en: "Keep company cars clash-free: log odometer photos on return, track fuel costs, and catch renewals."
+  zh: 公车不再撞车：时间轴锁档期，出还车拍照记里程，油耗与保险年检到期提醒。
 author: kuaifan
 website: https://www.dootask.com/
 github: https://github.com/dootask/fleet

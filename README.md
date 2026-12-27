@@ -1,6 +1,6 @@
 # Fleet & Vehicle Management
 
-Manage company vehicles cleanly from booking and conflict-free dispatch to odometer photo logs, expenses, and renewal alerts.
+See who has which company car, when it comes back, whether it got scratched, what it costs per 100 km, and whose insurance expires next—all without chasing chat threads or paper clipboards.
 
 <!-- github-only-start -->
 <picture>
@@ -11,23 +11,23 @@ Manage company vehicles cleanly from booking and conflict-free dispatch to odome
 
 ## Key Features
 
-- **Visual Dispatch Timeline**: View all vehicles on a day/week schedule with automatic double-booking prevention.
-- **End-to-End Trip Lifecycle**: Track request, approval, checkout, and return with start/end odometer readings and photo proof.
-- **Fuel, Maintenance & Cost Analytics**: Log fuel, EV charging, repairs, and fines with automatic monthly and per-100km cost metrics.
-- **Insurance & Service Alerts**: Receive automated reminders 30 days ahead of insurance, inspection, or service due dates.
-- **Fleet Reports & Excel Export**: Export trip histories and vehicle expense sheets for monthly reconciliation.
+- **Day & Week Timeline with Hard Conflict Locks**: View every car's schedule at once and click any open slot to book. Overlapping bookings are blocked with the conflicting trip and driver shown, while vehicles in repair or retired are striped out so no one dispatches them by mistake.
+- **Key Checkout & Photo-Verified Return**: Approvers can swap vehicles or assign a driver before handoff. Checkout prefills the current odometer; return requires a valid ending reading, logs tolls or parking, and attaches dashboard or exterior photos. Marking a car as damaged automatically switches it to maintenance and alerts fleet admins.
+- **Per-Vehicle Fuel, Toll & Maintenance Accounting**: Log fuel, EV charging, repairs, insurance, and traffic fines under Fuel & Maint., then let monthly totals and cost per 100 km calculate automatically from completed trip mileage.
+- **Early Insurance, Inspection & Service Alerts**: Automatic checks flag policies, inspections, and mileage-based services 30 days ahead. Bind a DooTask fleet chat group for alert digests or spin up a renewal task right from the vehicle card.
+- **Two-Sheet Excel Export**: Export trip histories and vehicle expenses together for month-end admin reviews and accounting reconciliation.
 
 ## Ideal For
 
-- Admin & Fleet Managers: daily vehicle dispatch, airport pickups, and condition logs
-- Field & Sales Teams: easy trip requests with clear mileage and fuel accountability
-- Finance & Operations: per-vehicle cost tracking and compliance renewal monitoring
+- Admin & Fleet Managers: daily vehicle scheduling, client pickups, condition proof, and repair tracking
+- Field & Project Teams: project-linked vehicle booking with transparent mileage and road costs
+- Finance & Operations: monthly per-car cost comparisons and timely compliance renewals
 
 ## Quick Start
 
-1. Register company vehicles with current mileage and renewal dates in Vehicles.
-2. Employees submit trip requests; dispatchers assign conflict-free vehicles from the timeline.
-3. Log checkout/return mileage with photos and record fuel or maintenance in Expenses.
+1. Open **Fleet & Vehicle Management** from the DooTask Apps menu, and register each car's plate, current odometer, and renewal dates in **Vehicles**.
+2. Employees book open slots from the **Schedule** timeline (or click **Book Vehicle**), and dispatchers approve or reassign vehicles and drivers.
+3. Log checkout and return mileage with photos, record fuel or repairs in **Fuel & Maint.**, and link a fleet alert group under **Alerts & Config**.
 
 <!-- github-only-start -->
 ---
