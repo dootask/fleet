@@ -3,7 +3,10 @@
 Manage company vehicles cleanly from booking and conflict-free dispatch to odometer photo logs, expenses, and renewal alerts.
 
 <!-- github-only-start -->
-![Fleet & Vehicle Management Preview](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="Fleet & Vehicle Management Preview" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## Key Features

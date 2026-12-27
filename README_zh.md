@@ -3,7 +3,10 @@
 统一管理公司公务车与商务车队，从在线预约派车、防撞车调度、出还车里程拍照留证到油电维保成本分析一站式闭环。
 
 <!-- github-only-start -->
-![企业用车与车队管理界面预览](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="企业用车与车队管理界面预览" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## 核心功能
