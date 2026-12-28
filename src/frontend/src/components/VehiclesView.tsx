@@ -82,7 +82,7 @@ export function VehiclesView({
       content: lines.join('\n'),
     })
     if (res === 'unsupported') {
-      await showToast('info', '请在 DooTask 客户端内使用一键创建年检/保养任务')
+      await showToast('info', '请在工作台内使用一键创建年检/保养任务')
     }
   }
 

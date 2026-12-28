@@ -83,7 +83,7 @@ export function SettingsView({
       setDialogIdInput(String(res.groups[0].dialogId))
       setDialogNameInput(res.groups[0].name)
     } else if (res.status === 'unsupported') {
-      await showToast('info', '请在 DooTask 客户端内选群，或直接填写群会话 ID')
+      await showToast('info', '请在工作台内选群，或直接填写群会话 ID')
     }
   }
 
@@ -148,7 +148,7 @@ export function SettingsView({
         .join('\n'),
     })
     if (res === 'unsupported') {
-      await showToast('info', '请在 DooTask 客户端内使用一键创建年检/保养任务')
+      await showToast('info', '请在工作台内使用一键创建年检/保养任务')
     }
   }
 
@@ -239,7 +239,7 @@ export function SettingsView({
           <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
             <div>
               <label className="mb-1 block text-xs text-[var(--text-2)]">
-                车务预警群 ID（DooTask 群组会话 ID）
+                车务预警群 ID（群组会话 ID）
               </label>
               <div className="flex items-center gap-2">
                 <input

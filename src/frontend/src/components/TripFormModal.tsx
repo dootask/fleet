@@ -342,7 +342,7 @@ export function TripFormModal({
           {projects.length > 0 && (
             <div>
               <label className="mb-1.5 block text-xs font-medium text-[var(--text-2)]">
-                关联 DooTask 项目（可选）
+                关联工作区项目（可选）
               </label>
               <AppSelect
                 value={projectId}

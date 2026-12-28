@@ -342,7 +342,7 @@ export function TripDetailDrawer({
       projectId: view.projectId > 0 ? view.projectId : undefined,
     })
     if (res === 'unsupported') {
-      await showToast('info', '请在 DooTask 客户端内使用一键创建任务')
+      await showToast('info', '请在工作台内使用一键创建任务')
     }
   }
 
